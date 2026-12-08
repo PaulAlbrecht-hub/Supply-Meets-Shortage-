@@ -1,0 +1,812 @@
+﻿bereich_code;bereich_label;schwerpunkt_code;schwerpunkt_label;spez_code;spez_label
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2010;Mathematik, Statistik;C 2010-10;Mathematik - allgemein
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2010;Mathematik, Statistik;C 2010-20;Statistik, Statistikprogramme, Wahrscheinlichkeitsrechnung
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2010;Mathematik, Statistik;C 2010-15;Angewandte Mathematik, Fachrechnen
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2015;Technisch-naturwissenschaftliches Grundwissen;;
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2020;Naturwissenschaftliches Labor;;
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2025;Biologie, Biotechnologie;C 2025-15;Biotechnologie
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2025;Biologie, Biotechnologie;C 2025-10;Biologie
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2030;Chemie;C 2030-10;Chemie, chemische Technik
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2030;Chemie;C 2030-15;Analytische Chemie
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2035;Geowissenschaften, Geoinformationssysteme;;
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2040;Physik, physikalische Messtechnik;C 2040-10;Physik
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2040;Physik, physikalische Messtechnik;C 2040-15;Physikalische Messtechnik
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2045;Pharmazie, Pharmatechnik;;
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2050;Verfahrenstechnik;;
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2055;Werkstoff-, Materialwissenschaften;C 2055-10;Werkstofftechnik
+C 20;Mathematik, Naturwissenschaften, Verfahrenstechnik;C 2055;Werkstoff-, Materialwissenschaften;C 2055-15;Werkstoffprüfung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2210;Film, Funk, Fernsehen;C 2210-10;Film-, Fernseh-, Videoproduktion
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2210;Film, Funk, Fernsehen;C 2210-30;Hörfunk
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2210;Film, Funk, Fernsehen;C 2210-15;Bild-, Ton-, Kameratechnik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2210;Film, Funk, Fernsehen;C 2210-20;Drehbucharbeit
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2210;Film, Funk, Fernsehen;C 2210-25;Regie- und Dreharbeit, Aufnahme- und Produktionsleitung, Filmausstattung, Szenenbild
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-10;Journalistik, Publizistik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-15;Technische Redaktion
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-20;Schreiben, literarische Produktion
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-25;Verlagswesen
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-30;Buchhandel
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-10-10;Journalistik, Publizistik - allgemein
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-10-15;Online-Redaktion, Cross-Media-Publishing
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-10-20;Journalistische Arbeitstechniken
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2215;Journalistik, Literatur- und Verlagswesen, Buchhandel;C 2215-10-25;Hörfunk- und Fernsehjournalismus
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2220;Bibliotheks-, Dokumentations-, Archivwesen, Museologie;C 2220-10;Bibliothekswesen
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2220;Bibliotheks-, Dokumentations-, Archivwesen, Museologie;C 2220-15;Informations- und Dokumentationswesen
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2220;Bibliotheks-, Dokumentations-, Archivwesen, Museologie;C 2220-20;Archivwesen
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2220;Bibliotheks-, Dokumentations-, Archivwesen, Museologie;C 2220-25;Museologie
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2225;Restaurierung, Denkmalschutz;C 2225-10;Restaurierung, Historische Materialkunde und Handwerkstechniken
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2225;Restaurierung, Denkmalschutz;C 2225-15;Denkmalschutz und -pflege
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2230;Politik, Soziologie, Philosophie, Geschichte;C 2230-10;Politik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2230;Politik, Soziologie, Philosophie, Geschichte;C 2230-15;Soziologie
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2230;Politik, Soziologie, Philosophie, Geschichte;C 2230-20;Philosophie, Ethik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2230;Politik, Soziologie, Philosophie, Geschichte;C 2230-25;Geschichte, Kulturgeschichte
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2235;Medien-, Kultur-, Musikmanagement;;
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-10;Musik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-15;Tanz
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-20;Theater, Schauspiel
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-25;Veranstaltungs-, Bühnen- und Pyrotechnik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-10-10;Musik - allgemein
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-10-15;Musikschulleitung, Chor- und Orchesterleitung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-10-20;Musik, Rhythmus und Bewegung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-10-25;Musikalische Elementarerziehung, Musikpädagogik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-15-10;Tanz - allgemein
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-15-15;Tanzpädagogik, Tanzleitung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-20-10;Theater, Schauspiel - allgemein
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2240;Musik, Tanz, Theater, Veranstaltungstechnik;C 2240-20-15;Theaterpädagogik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-10;Bildhauerei, Plastisches Gestalten
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-15;Kunstmalerei, Grafik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-20;Produktgestaltung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-25;Raumgestaltung, -ausstattung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-15-10;Kunstmalerei, Grafik - allgemein
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-15-15;Farblehre, Bild- und Schriftgestaltung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-15-20;Mal- und Zeichentechniken
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-15-25;Studienvorbereitung - Bereich Kunst/Grafik/Gestaltung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-25-10;Raumgestaltung, -ausstattung - allgemein
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2245;Bildende Kunst, Produkt-, Raumgestaltung;C 2245-25-15;Feng Shui
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2250;Foto-, Mediengestaltung;C 2250-10;Fotografie, Fototechnik
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2250;Foto-, Mediengestaltung;C 2250-15;Desktop-Publishing (DTP)
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2250;Foto-, Mediengestaltung;C 2250-20;Digitale Bildbearbeitung
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2250;Foto-, Mediengestaltung;C 2250-25;Computergrafik, -animation
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2250;Foto-, Mediengestaltung;C 2250-30;PDF-Dokumentenmanagement
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2250;Foto-, Mediengestaltung;C 2250-35;Mediengestaltung, Multimedia-Produktion, Webdesign
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2255;Druck und Weiterverarbeitung;C 2255-10;Druckvorstufe
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2255;Druck und Weiterverarbeitung;C 2255-15;Drucktechnik, -verfahren
+C 22;Medien, Kultur, Gesellschaft, Gestaltung, Kunst;C 2255;Druck und Weiterverarbeitung;C 2255-20;Druckweiterverarbeitung, Buchbinden
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-10;Gasschweißen
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-10-10;Gasschweißen - DVS-IIW/EWF G 3 - G 6 (Stahl)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-10-15;Gasschweißen - Sonderschulungen nach DIN EN 287-1/DIN EN ISO
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-10-20;Gasschweißen - sonstige Lehrgänge
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-15;Lichtbogen-, Elektrodenhandschweißen
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-15-10;Lichtbogen-, Elektrodenhandschweißen - DVS-IIW/EWF E 1 - E 6 (Stahl)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-15-15;Lichtbogen-, Elektrodenhandschweißen - Sonderschulungen nach DIN EN 287-1/DIN EN ISO
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-15-20;Lichtbogen-, Elektrodenhandschweißen - sonstige Lehrgänge
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-20;Metallaktivgasschweißen - MAG
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-20-10;MAG-Schweißen - DVS-IIW/EWF MAG-St 1 - St 6 (Stahl)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-20-15;MAG-Schweißen - DVS-IIW/EWF MAG-CrNi 1 - CrNi 6 (Chrom-Nickel)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-20-20;MAG-Schweißen - Sonderschulungen nach DIN EN 287-1/DIN EN ISO
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-20-25;MAG-Schweißen - sonstige Lehrgänge (Stahl, Chrom-Nickel, Betonstahl)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-25;Metallinertgasschweißen - MIG
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-25-10;MIG-Schweißen - DVS-IIW/EWF MIG-Al 1 - Al 6 (Aluminium)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-25-15;MIG-Schweißen - Sonderschulungen nach DIN EN 287-1/DIN EN ISO
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-25-20;Metallinertgasschweißen - sonstige Lehrgänge
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-30;Wolframschutzgas-, Wolframinertgasschweißen - WIG
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-30-10;WSG-, WIG-Schweißen - DVS-IIW/EWF WIG-St 1 - St 6 (Stahl)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-30-15;WSG-, WIG-Schweißen - DVS-IIW/EWF WIG-CrNi 1 - CrNi 6 (Chrom-Nickel)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-30-20;WSG-, WIG-Schweißen - DVS-IIW/EWF WIG-Al 1 - Al 6 (Aluminium)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-30-25;WSG-, WIG-Schweißen - Sonderschulungen nach DIN EN 287-1/DIN EN ISO
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-30-30;WSG-, WIG-Schweißen - sonstige Lehrgänge
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-35;Schweißen - Kombinationsschulungen, sonstige Lehrgänge
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-40;Sonderschweißverfahren, automatisiertes Schweißen
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-45;Schweißen - Aufsicht, Konstruktion, Lehre
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-50;Trenntechniken, Schneid- und Richtverfahren
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-55;Lötverfahren
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2445;Schweiß-, Füge- und Trenntechniken;C 2445-60;Klebtechniken
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-10;Metallbe- und -verarbeitung - allgemein
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-15;Metallbe- und -verarbeitung - spezielle Verfahren
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-15-10;Hütten-, Gießereitechnik, Umformtechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-15-15;Spanende Metallverformung (Drehen, Fräsen)
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-15-20;Galvanik, Oberflächenbehandlung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-20;Schlosserei, Stahl- und Metallbau
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-25;Blechbe- und -verarbeitung, Behälter- und Apparatebau
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2410;Metallbe- und -verarbeitung;C 2410-30;Blitzschutzanlagenbau und -prüfung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2415;Maschinen-, Anlagenbau, -betrieb;C 2415-10;Maschinen-, Anlagenbau
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2415;Maschinen-, Anlagenbau, -betrieb;C 2415-15;Maschinen-, Anlagenbetrieb, -überwachung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2420;Installation, Gebäudetechnik;C 2420-10;Rohrschlosserei, Rohrleitungsmontage
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2420;Installation, Gebäudetechnik;C 2420-15;Sanitärtechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2420;Installation, Gebäudetechnik;C 2420-30;Lüftungs-, Klima-, Kältetechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2420;Installation, Gebäudetechnik;C 2420-35;Gebäudesystemtechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2420;Installation, Gebäudetechnik;C 2420-20;Heizungstechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2420;Installation, Gebäudetechnik;C 2420-25;Gastechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2425;Werkzeugbau, Feinwerktechnik, Optik;C 2425-10;Werkzeugbau
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2425;Werkzeugbau, Feinwerktechnik, Optik;C 2425-15;Feinwerktechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2425;Werkzeugbau, Feinwerktechnik, Optik;C 2425-20;Technische Optik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2430;Produktionstechnik, Robotik;C 2430-10;Produktions-, Fertigungstechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2430;Produktionstechnik, Robotik;C 2430-15;NC-/CNC-Technik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2430;Produktionstechnik, Robotik;C 2430-15-10;NC-/CNC-Technik - Anwendung und Betrieb
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2430;Produktionstechnik, Robotik;C 2430-15-15;NC-/CNC-Technik - Programmierung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2430;Produktionstechnik, Robotik;C 2430-20;Robotik, Handhabungstechnik, CAM/CIM-Technik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2435;Automatisierung, Steuerungstechnik;C 2435-10;Automatisierungstechnik, -systeme
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2435;Automatisierung, Steuerungstechnik;C 2435-10-10;Automatisierungstechnik - allgemein
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2435;Automatisierung, Steuerungstechnik;C 2435-10-15;Automatisierungstechnik - spezielle Systeme
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2435;Automatisierung, Steuerungstechnik;C 2435-10-20;Prozessautomatisierung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2435;Automatisierung, Steuerungstechnik;C 2435-15;SPS-Technik, SPS-Programmierung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2435;Automatisierung, Steuerungstechnik;C 2435-20;Hydraulik, Pneumatik, Hybride Steuerungstechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10;Kraftfahrzeugtechnik, -instandhaltung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-20;Fahrzeugsachverständigenwesen, -prüfung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-25;Luft-, Raumfahrttechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-30;Schiff-, Bootsbau, Meerestechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-35;Eisenbahn-, Schienenfahrzeugtechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-40;Zweiradtechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-15;Elektromobilität
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-25;Kraftfahrzeugtechnik, -instandhaltung - Hydraulik, Pneumatik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-35;Kraftfahrzeugtechnik, -instandhaltung - Motortechnik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-10;Kraftfahrzeugtechnik, -instandhaltung - allgemein
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-15;Kraftfahrzeugtechnik, -instandhaltung - Abgasuntersuchung
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-20;Kraftfahrzeugtechnik, -instandhaltung - Elektrik, Elektronik
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-30;Kraftfahrzeugtechnik, -instandhaltung - Karosserie
+C 24;Metall, Maschinen- und Fahrzeugbau;C 2440;Fahrzeugtechnik, -prüfung;C 2440-10-40;Kraftfahrzeugtechnik, -instandhaltung - Sicherheitstechnik
+C 26;Pädagogik, Soziales;C 2610;Erziehung, Pädagogik - übergreifend;C 2610-10;Pädagogische Diagnostik, Konzepte, Methoden
+C 26;Pädagogik, Soziales;C 2610;Erziehung, Pädagogik - übergreifend;C 2610-15;Lernpädagogik, Lernberatung
+C 26;Pädagogik, Soziales;C 2610;Erziehung, Pädagogik - übergreifend;C 2610-25;Erziehung, Pädagogik - sonstige Fachfortbildung
+C 26;Pädagogik, Soziales;C 2610;Erziehung, Pädagogik - übergreifend;C 2610-20;Erlebnispädagogik
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10;Elementarpädagogik
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-15;Schulpädagogik, Fachdidaktik
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10-10;Elementarpädagogik/-erziehung - allgemein
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10-11;Elementarerziehung - Grundqualifizierung
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10-15;Kreative Elementarerziehung
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10-20;Körperarbeit und Bewegungserziehung mit Kindern
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10-25;Sprachentwicklung, -förderung, Kommunikation mit Kindern
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-10-30;Integrative Elementarerziehung
+C 26;Pädagogik, Soziales;C 2615;Elementarpädagogik, Schulpädagogik;C 2615-20;Horterziehung
+C 26;Pädagogik, Soziales;C 2620;Erwachsenenbildung;C 2620-10;Erwachsenenbildung - Methoden, Didaktik
+C 26;Pädagogik, Soziales;C 2620;Erwachsenenbildung;C 2620-20;Erwachsenenbildung - sonstige Fachfortbildung
+C 26;Pädagogik, Soziales;C 2620;Erwachsenenbildung;C 2620-15;Erwachsenenbildung - Kursleitung
+C 26;Pädagogik, Soziales;C 2625;Heil- und Sonderpädagogik;C 2625-10;Sonderpädagogische Diagnostik, Frühförderung
+C 26;Pädagogik, Soziales;C 2625;Heil- und Sonderpädagogik;C 2625-15;Arbeit mit Menschen mit körperlichen, Lernbehinderungen
+C 26;Pädagogik, Soziales;C 2625;Heil- und Sonderpädagogik;C 2625-35;Heil- und Sonderpädagogik - sonstige Fachfortbildung
+C 26;Pädagogik, Soziales;C 2625;Heil- und Sonderpädagogik;C 2625-25;Arbeit mit Menschen mit psychischen Behinderungen
+C 26;Pädagogik, Soziales;C 2625;Heil- und Sonderpädagogik;C 2625-30;Heilpädagogisches Reiten, Tiertherapien
+C 26;Pädagogik, Soziales;C 2625;Heil- und Sonderpädagogik;C 2625-20;Arbeit mit Menschen mit geistigen Behinderungen
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10;Soziale Beratungsarbeit
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-10;Soziale Beratung, Coaching - Techniken, Methoden
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15;Soziale Beratung für bestimmte Zielgruppen
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-20;Soziale Beratung - sonstige Fachfortbildung
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-15;Jugendarbeit, Familienhilfe
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-20;Entwicklungszusammenarbeit
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-25;Supervision, Gruppenarbeit in sozialen Arbeitsfeldern
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-30;Konfliktmanagement, Mediation
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-35;Sozialmanagement
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-40;Sozialarbeit, Sozialpädagogik - sonstige Fachfortbildung
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-45;Integrationsbegleiter/innen (Schule)
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-50;Integrationsbegleiter/innen (Migration)
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15-10;Familienberatung
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15-15;Elternberatung, Erziehungsberatung
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15-20;Schuldnerberatung
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15-25;Sucht- und Drogenberatung
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15-35;Soziale Beratung - weitere Zielgruppen
+C 26;Pädagogik, Soziales;C 2630;Sozialarbeit, Sozialpädagogik;C 2630-10-15-30;Trauerbegleitung
+C 26;Pädagogik, Soziales;C 2635;Theologie, Religionspädagogik;C 2635-10;Theologie - allgemein
+C 26;Pädagogik, Soziales;C 2635;Theologie, Religionspädagogik;C 2635-15;Gemeindearbeit, Seelsorge
+C 26;Pädagogik, Soziales;C 2635;Theologie, Religionspädagogik;C 2635-20;Religionspädagogik
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2810;Qualitätsmanagement, -sicherung;C 2810-10;Qualitätsmanagement, -sicherung - allgemein
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2810;Qualitätsmanagement, -sicherung;C 2810-15;Qualitätsmanagementmethoden, -werkzeuge
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2810;Qualitätsmanagement, -sicherung;C 2810-20;Qualitätsmanagementsysteme
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2810;Qualitätsmanagement, -sicherung;C 2810-25;Qualitätsmanagementbeauftragte, -auditoren - Schulungen
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2815;Qualitätsprüfung, -technik;;
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2820;Wartung, Instandhaltung;;
+C 28;Qualitätsmanagement, -sicherung, Instandhaltung;C 2825;Hausmeisterdienste;;
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-10;Arbeitssicherheit, Arbeitsschutz, Unfallverhütung - allgemein
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-15;Sicherheitsbeauftragte/-fachkräfte - Schulungen
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-20;Umgang mit Gefahrstoffen
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-25;Strahlenschutz im nichtmedizinischen Bereich
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-30;Laserschutz
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-35;Anlagensicherheit, Störfallvorsorge
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-16;Sicherheit auf Kinderspielplätzen
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-17;Arbeitsschutz-Management-System - Sicherheits-Certifikat-Contraktoren (SCC)
+C 30;Schutz und Sicherheit, Reinigung;C 3010;Arbeits-, Anlagensicherheit;C 3010-18;Arbeitssicherheit - Motorsäge bzw. Arbeitssicherheit - Baumarbeiten
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-30;Objektschutz, Einbruch- und Diebstahlschutz
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-40;Sachkunde nach § 34a GewO (Bewachungsgewerbe)
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-10;Wach- und Sicherheitsdienste - allgemein
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-15;Geld- und Werttransporte
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-20;Personenschutz, Veranstaltungsschutz
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-25;Werkschutz
+C 30;Schutz und Sicherheit, Reinigung;C 3015;Wach- und Sicherheitsdienste;C 3015-35;Empfangs- und Pfortendienst
+C 30;Schutz und Sicherheit, Reinigung;C 3020;Brand-, Explosions- und Katastrophenschutz;C 3020-10;Brand-, Explosions- und Katastrophenschutz - allgemein
+C 30;Schutz und Sicherheit, Reinigung;C 3020;Brand-, Explosions- und Katastrophenschutz;C 3020-15;Brand- und Explosionsschutzbeauftragte - Schulungen
+C 30;Schutz und Sicherheit, Reinigung;C 3020;Brand-, Explosions- und Katastrophenschutz;C 3020-20;Brandschutzanlagen, Brandmeldetechnik
+C 30;Schutz und Sicherheit, Reinigung;C 3025;Hygiene, Schädlingsbekämpfung;C 3025-10;Hygiene - allgemein
+C 30;Schutz und Sicherheit, Reinigung;C 3025;Hygiene, Schädlingsbekämpfung;C 3025-15;Hygienebeauftragte, -verantwortliche - Schulungen
+C 30;Schutz und Sicherheit, Reinigung;C 3025;Hygiene, Schädlingsbekämpfung;C 3025-20;Lebensmittel-, Küchenhygiene
+C 30;Schutz und Sicherheit, Reinigung;C 3025;Hygiene, Schädlingsbekämpfung;C 3025-25;Hygiene im Gesundheitsbereich
+C 30;Schutz und Sicherheit, Reinigung;C 3025;Hygiene, Schädlingsbekämpfung;C 3025-30;Schädlingsbekämpfung
+C 30;Schutz und Sicherheit, Reinigung;C 3030;Reinigung;C 3030-10;Reinigung - allgemein
+C 30;Schutz und Sicherheit, Reinigung;C 3030;Reinigung;C 3030-15;Gebäude-, Glas-, Fassadenreinigung
+C 30;Schutz und Sicherheit, Reinigung;C 3030;Reinigung;C 3030-20;Textilreinigung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3210;Arbeits- und Kreativitätstechniken;C 3210-10;Arbeitstechniken und -organisation
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3210;Arbeits- und Kreativitätstechniken;C 3210-15;Zeit- und Selbstmanagement
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3210;Arbeits- und Kreativitätstechniken;C 3210-20;Stressmanagement
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3210;Arbeits- und Kreativitätstechniken;C 3210-25;Lern- und Gedächtnistechniken
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3210;Arbeits- und Kreativitätstechniken;C 3210-30;Kreativitäts- und Problemlösungstechniken
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3210;Arbeits- und Kreativitätstechniken;C 3210-35;Informations- und Wissensmanagement
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-10;Personale Kompetenzen
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-10-10;Persönlichkeitsentwicklung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-10-15;Repräsentationstraining, Selbstvermarktung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-10-20;Eigenmotivation, persönliche Leistungssteigerung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-15;Soziale Kompetenzen
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-15-10;Soziale Kompetenzen - allgemein
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-15-15;Interkulturelle Kompetenz
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20;Kommunikative Kompetenzen
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-10;Kommunikationstraining - allgemein
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-15;Rhetorik, Stimm- und Sprachtraining
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-20;Körpersprache
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-25;Gesprächsführung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-30;Verhandlungsführung, Argumentations-, Überzeugungstechniken
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-35;Vorträge, Moderation, Präsentation
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-40;Gesprächsführung am Telefon
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3215;Persönlichkeit und Kommunikation;C 3215-20-45;Schriftliche Kommunikation, Berichte, Protokolle
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3220;Mitarbeiterführung, Teamarbeit, -führung;C 3220-10;Mitarbeiterführung - allgemein
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3220;Mitarbeiterführung, Teamarbeit, -führung;C 3220-15;Führungsstile, -techniken, -instrumente
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3220;Mitarbeiterführung, Teamarbeit, -führung;C 3220-20;Teamarbeit, -führung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-20-25;Spezielle Maßnahmen für ältere Arbeitslose
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-20-10;Wiedereinstieg in den Beruf - allgemein
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-20-15;Spezielle Maßnahmen für Berufsrückkehrer/innen
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-20-20;Spezielle Maßnahmen für Langzeitarbeitslose
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-10;Bewerbungstraining
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-15;Berufs- und Karriereplanung
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3225;Bewerbungstraining, Berufs- und Karriereplanung;C 3225-20;Wiedereinstieg in den Beruf
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3230;Prüfungsvorbereitung;;
+C 32;Soft Skills, Karriereplanung, Existenzgründung;C 3235;Existenzgründung, Existenzsicherung;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1210;Holzkunde, Holzwerkstoffe, Holzbe- und -verarbeitung;C 1210-10;Holzkunde, Holzwerkstoffe, Holzbe- und -verarbeitung - allgemein
+C 12;Holz, Papier, Kunststoff, Textil;C 1210;Holzkunde, Holzwerkstoffe, Holzbe- und -verarbeitung;C 1210-15;Holzbau
+C 12;Holz, Papier, Kunststoff, Textil;C 1210;Holzkunde, Holzwerkstoffe, Holzbe- und -verarbeitung;C 1210-20;Holzschutz
+C 12;Holz, Papier, Kunststoff, Textil;C 1215;Möbelbau, Polsterei;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1220;Papiererzeugung, -verarbeitung;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1225;Verpackungsmittelherstellung;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1230;Kunststoffkunde, Kunststoffbe- und -verarbeitung;C 1230-10;Kunststoffkunde, Kunststoffbe- und -verarbeitung - allgemein
+C 12;Holz, Papier, Kunststoff, Textil;C 1230;Kunststoffkunde, Kunststoffbe- und -verarbeitung;C 1230-15;Kunststoffverarbeitung - Spritzgießen, Extrusion u.a. Urformverfahren
+C 12;Holz, Papier, Kunststoff, Textil;C 1230;Kunststoffkunde, Kunststoffbe- und -verarbeitung;C 1230-20;Kunststoffverarbeitung - Schweißen, Kleben und andere Fügeverfahren
+C 12;Holz, Papier, Kunststoff, Textil;C 1235;Kautschukverarbeitung;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1240;Textilerzeugung, -veredlung;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1245;Bekleidungsherstellung, Schneiderei;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1250;Textil-, Bekleidungsdesign;;
+C 12;Holz, Papier, Kunststoff, Textil;C 1255;Lederherstellung, -verarbeitung;;
+C 14;IT, Computer;C 1410;Computer- und Internetnutzung - übergreifend;C 1410-10;Computer-/IT-Grundlagen
+C 14;IT, Computer;C 1410;Computer- und Internetnutzung - übergreifend;C 1410-15;Computer-/IT-Aufbauwissen
+C 14;IT, Computer;C 1410;Computer- und Internetnutzung - übergreifend;C 1410-20;Internetnutzung
+C 14;IT, Computer;C 1410;Computer- und Internetnutzung - übergreifend;C 1410-30;Betriebssysteme - Nutzung
+C 14;IT, Computer;C 1410;Computer- und Internetnutzung - übergreifend;C 1410-20-10;Internetnutzung - allgemein
+C 14;IT, Computer;C 1410;Computer- und Internetnutzung - übergreifend;C 1410-20-15;Internetnutzung - Online-Recherche
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-10;Office-Softwarepakete
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-10-10;MS Office - Grundlagen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-10-15;MS Office - Aufbaukurse, Kompaktkurse
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-10-20;OpenOffice - Anwendungen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-10-25;Andere Office-Softwarepakete
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-15;Textverarbeitungsprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-15-10;MS Word - Grundlagen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-15-15;MS Word - Aufbaukurse, Kompaktkurse
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-15-20;Tastschreiben am Computer
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-15-25;Textverarbeitung nach der DIN Norm 5008
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-15-30;Andere Textverarbeitungsprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-20;Tabellenkalkulationsprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-20-10;MS Excel - Grundlagen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-20-15;MS Excel - Aufbaukurse, Kompaktkurse
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-20-20;Andere Tabellenkalkulationsprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-25;Präsentations-, Businessgrafikprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-25-10;MS PowerPoint - Grundlagen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-25-15;MS PowerPoint - Aufbaukurse, Kompaktkurse
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-25-20;Andere Präsentations-, Businessgrafikprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-30;E-Mail-Programme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-30-10;MS Outlook - Grundlagen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-30-15;MS Outlook - Aufbaukurse, Kompaktkurse
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-30-20;Andere E-Mail-Programme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-35;Datenbankprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-35-10;MS Access - Grundlagen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-35-15;MS Access - Aufbaukurse, Kompaktkurse
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-35-20;Andere Datenbankprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-40;Projektmanagementprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-40-10;MS Project - Anwendungen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-40-15;Andere Projektmanagementprogramme
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-45;Content-Management-Systeme (CMS) - Anwendungen
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-50;Anwenderzertifikate Standardsoftware (ECDL, PC-Führerscheine etc.)
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-50-10;ICDL - International Certification of Digital Literacy
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-50-15;Computerschein, PC-Führerschein
+C 14;IT, Computer;C 1415;IT-Anwendungen - Standardsoftware;C 1415-50-20;Xpert Europäischer Computer-Pass
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-10;Kaufmännische IT-Anwendungen und Qualifizierungen - allgemein
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15;SAP - Anwendungen und Qualifizierungen
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-10;SAP - Beraterschulungen
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-15;SAP FI (Finance)
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-20;SAP CO (Controlling)
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-25;SAP MM (Materials Management)
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-30;SAP SD (Sales and Distribution)
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-35;SAP PP (Production Planning)
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-40;SAP HR (Human Resources), HCM (Human Capital Management)
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-15-45;SAP - Andere Anwendungen / Kombinationskurse
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-20;Sage - Anwendungen und Qualifizierungen
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-25;Lexware - Anwendungen und Qualifizierungen
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-30;Datev - Anwendungen und Qualifizierungen
+C 14;IT, Computer;C 1420;IT-Anwendungen - kaufmännisch-betriebswirtschaftlicher Bereich/Dienstleistungen;C 1420-35;E-Business, E-Commerce, Shop-Systeme
+C 14;IT, Computer;C 1425;IT-Anwendungen - naturwissenschaftlich-technischer Bereich;;
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-10;System-, Netzwerkadministration
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-10-10;System-, Netzwerkadministration - allgemein
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-10-15;Microsoft-Systeme - Administration und Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-10-20;Linux-Systeme - Administration und Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-10-25;Andere Betriebssysteme, Netzwerke - Administration und Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-15;Datenbankadministration
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-15-10;Datenbankadministration - allgemein
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-15-15;MS SQL Server - Administration und Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-15-20;Oracle - Administration und Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-15-25;Andere Datenbanksysteme - Administration und Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-20;Web-Administration
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-20-10;Web-Administration - allgemein
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-20-15;Web-Administration - spezielle Web Server
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-25;IT-Sicherheit, Datenschutz
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-25-10;IT-Sicherheit, Datenschutz - allgemein
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-25-15;Internetsicherheit, Virenschutz
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-25-20;IT-Sicherheit - Zertifizierungen
+C 14;IT, Computer;C 1430;System-, Netzwerk-, Datenbankadministration;C 1430-25-25;Datenschutzbeauftragte (IT)
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-15-20;Oracle - Datenbankentwicklung, -programmierung und Zertifizierungen
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-15-25;Andere Datenbanksysteme - Datenbankentwicklung, -programmierung und Zertifizierungen
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-20;Software-Qualitätssicherung, Software-Testmanagement
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-55;App-Entwicklung, -Programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-40-10;Softwareprodukte
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-40-15;Programmiersprachen
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-60;Webentwicklung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10;Software-, Webentwicklung, Programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-10;Softwareentwicklung, Programmierung - allgemein
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-15;Java-Programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-20;Microsoft .NET-Programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-25;PHP-Programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-30;SAP - ABAP-Programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-35;JavaScript und andere Script-Sprachen
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-40;Web-, Internetprogrammierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-45;Softwareentwicklung, Programmierung - andere Programmiersprachen/Technologien
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-10-50;Softwareentwicklung, Programmierung - Zertifizierungen
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-15;Datenbankentwicklung, -programmierung
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-15-10;Datenbankentwicklung, -programmierung - allgemein
+C 14;IT, Computer;C 1435;Softwareentwicklung, Programmierung;C 1435-15-15;MS SQL Server - Datenbankentwicklung, -programmierung und Zertifizierungen
+C 14;IT, Computer;C 1440;IT-Management, IT-Anwendungsberatung, Support;C 1440-10;IT-Projektmanagement
+C 14;IT, Computer;C 1440;IT-Management, IT-Anwendungsberatung, Support;C 1440-15;IT-Service-Management, IT Infrastructure Library (ITIL)
+C 14;IT, Computer;C 1440;IT-Management, IT-Anwendungsberatung, Support;C 1440-20;IT-Anwendungsberatung, Support
+C 16;Lager, Logistik, Verkehr;C 1618;Logistik;C 1618-10;Logistik - allgemein
+C 16;Lager, Logistik, Verkehr;C 1618;Logistik;C 1618-15;Logistikmanagement, Supply Chain Management
+C 16;Lager, Logistik, Verkehr;C 1618;Logistik;C 1618-20;Transportlogistik
+C 16;Lager, Logistik, Verkehr;C 1618;Logistik;C 1618-25;Distributions- und Entsorgungslogistik
+C 16;Lager, Logistik, Verkehr;C 1610;Einkauf;C 1610-10;Einkauf - allgemein
+C 16;Lager, Logistik, Verkehr;C 1610;Einkauf;C 1610-15;Einkaufsstrategien
+C 16;Lager, Logistik, Verkehr;C 1610;Einkauf;C 1610-20;Einkaufsverhandlungen
+C 16;Lager, Logistik, Verkehr;C 1615;Lager;C 1615-10;Lagermanagement
+C 16;Lager, Logistik, Verkehr;C 1615;Lager;C 1615-15;Lagerwirtschaft
+C 16;Lager, Logistik, Verkehr;C 1615;Lager;C 1615-20;Material- und Warenwirtschaft
+C 16;Lager, Logistik, Verkehr;C 1615;Lager;C 1615-30;Gabelstapler-/Flurförderzeug-Führerscheine und Unterweisung
+C 16;Lager, Logistik, Verkehr;C 1615;Lager;C 1615-20-10;Material- und Warenwirtschaft - allgemein
+C 16;Lager, Logistik, Verkehr;C 1615;Lager;C 1615-20-15;Materialdisposition, Materialmanagement
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-10;Verkehr, Spedition - allgemein
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-10-10;Verkehrs- und Speditionswesen
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-10-15;Fachkunde für angehende Unternehmer/innen / Verkehrsleiter/innen im Personen-/Güterkraftverkehr
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-15;Gefahrguttransport, Ladungssicherung
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-15-10;Umgang mit Gefahrgut, Gefahrguttransport
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-15-15;Gefahrgutbeauftragte im Unternehmen - Schulungen
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-15-20;Gefahrgutfahrer/innen - Schulungen
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-15-25;Ladungssicherung
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20;Straßenverkehr
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20-10;Güter-/Personenverkehr - allgemein
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20-15;Führerscheine und Beförderungsberechtigungen
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20-20;EU-Berufskraftfahrer/innen - (Beschleunigte) Grundqualifikation / Weiterbildung nach Berufskraftfahrer-Qualifikations-Gesetz
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20-25;Service-, Kurier-, Expressfahrdienst
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20-30;Fahrlehrer/innen - Fachfortbildung
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-25;Schienenverkehr
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-30;Schiffsverkehr
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-35;Luftverkehr
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-35-10;Luftverkehr - allgemein
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-35-15;Luftsicherheit
+C 16;Lager, Logistik, Verkehr;C 1620;Verkehr, Spedition;C 1620-20-35;Führerscheinübergreifende Fortbildungen / Training
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1810;Landwirtschaft, Weinbau;C 1810-10;Landwirtschaft, Weinbau - allgemein
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1810;Landwirtschaft, Weinbau;C 1810-15;Pflanzenschutz
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1815;Tierzucht, -haltung;;
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1825;Forst- und Jagdwirtschaft;;
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1830;Fischerei, Fischwirtschaft;;
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1835;Gartenbau;C 1835-10;Garten- und Landschaftsbau
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1835;Gartenbau;C 1835-15;Baumpflege
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1835;Gartenbau;C 1835-25;Gartenbau - sonstige Fachfortbildung
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1835;Gartenbau;C 1835-20;Sportplatzbau, Golfplatzpflege
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1840;Floristik;;
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1845;Umwelt- und Naturschutz;C 1845-10;Umwelt- und Naturschutz - allgemein
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1845;Umwelt- und Naturschutz;C 1845-15;Betrieblicher Umweltschutz, Umweltmanagement
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1845;Umwelt- und Naturschutz;C 1845-20;Umweltmanagement-Beauftragte im Unternehmen - Schulungen
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1845;Umwelt- und Naturschutz;C 1845-25;Umweltmanagement-Auditor(en/innen) - Schulungen
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1845;Umwelt- und Naturschutz;C 1845-30;Immissions- und Emissionsschutz
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1845;Umwelt- und Naturschutz;C 1845-35;Betriebsbeauftragte für Immissionsschutz - Schulungen
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1850;Lebensmittel, Getränke;C 1850-10;Lebensmittelherstellung, -handwerk
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1850;Lebensmittel, Getränke;C 1850-20;Getränkeherstellung, Brauereiwesen
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1850;Lebensmittel, Getränke;C 1850-10-10;Bäckerei
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1850;Lebensmittel, Getränke;C 1850-10-15;Konditorei, Süßwarenherstellung
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1850;Lebensmittel, Getränke;C 1850-10-20;Fleischerei
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1850;Lebensmittel, Getränke;C 1850-15;Milch, Milchprodukte, Molkereiwesen
+C 18;Landwirtschaft, Umwelt, Lebensmittel;C 1820;Tierpflege;;
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-20-10;Kundenservice, Customer Relationship Management - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-20-15;Reklamationen, Beschwerden
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-15;Auslandsvertrieb
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-20;Technischer Vertrieb
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-35-10;Direktmarketing
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-35-15;Key-Account-Management (Großkundenbearbeitung)
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-35-20;Neukundengewinnung
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-35-15;Sponsoring
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-10;Marktforschung, Marktbeobachtung
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-15;Marketing
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-15-10;Marketing - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-15-15;Online-Marketing
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-15-20;Internationales Marketing
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-20;Kundenservice, Customer Relationship Management
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25;Vertrieb, Verkauf
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-10;Vertrieb - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-25;Vertrieb - Management, Organisation, Strategien
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-30;Verkaufstraining - Verkaufsgespräch, -beratung, -techniken
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-35;Markt- und Kundenbearbeitung, Neukundengewinnung
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-25-40;Telefonverkauf, Telefonmarketing, Call-Center
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-30;Werbung, Verkaufsförderung
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-30-10;Werbung, Verkaufsförderung - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-30-15;Werbetext, Werbemittelgestaltung
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-30-20;Dekoration, Warenpräsentation
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-35;Public Relations (PR)
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-35-10;Public Relations (PR) - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-35-20;Corporate Identity, Unternehmenskommunikation
+C 02;Büro, Wirtschaft und Verwaltung;C 0240;Marketing, Vertrieb, Werbung, PR;C 0240-40;Social Media
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-35-10;Personalbedarfsermittlung, -beschaffung und -auswahl - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-35-15;Einstellungsgespräche, Einstellungstests
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-35-20;Personalmarketing
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10;Personal- und betriebliches Sozialwesen
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-10;Personalwesen - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-30;Personalplanung und -entwicklung
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-35;Personalbedarfsermittlung, -beschaffung und -auswahl
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-40;Betriebliches Sozialwesen
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-15;Personalberatung und -vermittlung
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-20;Betriebliche Aus- und Fortbildung
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-25;Betriebsvertretung
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-15;Personaleinsatz, Arbeitszeitmodelle und -gestaltung
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-20;Kündigung, Personalbeurteilung, Arbeitszeugnisse
+C 02;Büro, Wirtschaft und Verwaltung;C 0245;Personal, Betriebsvertretung;C 0245-10-25;Personalvergütungssysteme, Tarifwesen
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-30;Europarecht, Internationales Recht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-40;Lebensmittelrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-10;Bankrecht, Versicherungsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-25;Handels- und Gesellschaftsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-30;Insolvenzrecht, Zwangsvollstreckungsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-45;Vertragsrecht und Recht der allgemeinen Geschäftsbedingungen
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-50;Wettbewerbs- und Urheberrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-55;Wirtschaftsrecht - weitere Rechtsgebiete
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-10;Öffentliche Verwaltung
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15;Recht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-10;Recht - allgemeine Grundlagen
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-15;Arbeitsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-20;Baurecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-25;Datenschutzrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-35;IT-, Internetrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-45;Sozialrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-50;Steuerrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-55;Umweltrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-60;Verwaltungsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65;Wirtschaftsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-70;Weitere Rechtsgebiete
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-75;Spezielle Lehrgänge für Juristen/Juristinnen, Rechtsanwalts- und Notariatsfachangestellte
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-20;Steuern, Wirtschaftsprüfung
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-25;Unternehmenskauf und -verkauf, Unternehmensnachfolge
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-35;Medienrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-15;Bürgerliches Recht, Zivilprozessrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-20;Haftungs- und Gewährleistungsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0250;Verwaltung, Recht, Steuern, Wirtschaftsprüfung;C 0250-15-65-40;Produkthaftungsrecht
+C 02;Büro, Wirtschaft und Verwaltung;C 0210;Büro, Sekretariat;C 0210-10;Büro, Sekretariat - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0210;Büro, Sekretariat;C 0210-15;Korrespondenz
+C 02;Büro, Wirtschaft und Verwaltung;C 0210;Büro, Sekretariat;C 0210-20;Bürokommunikation, -technik
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-25;Reisekostenabrechnung
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-30-10;Bilanz, Jahresabschluss und Rechnungslegung - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-30-15;Internationale Rechnungslegung
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10;Buchführung und Bilanz
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-10;Buchführung - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-15;Finanzbuchführung
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-20;Lohn- und Gehaltsbuchführung
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-10-30;Bilanz, Jahresabschluss und Rechnungslegung
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-15;Finanz- und Rechnungswesen
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-15-10;Rechnungswesen - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-15-15;Finanzwesen, -management, -planung
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-15-20;Kosten- und Leistungsrechnung, Kostenmanagement
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-15-25;Kalkulation
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-20;Controlling, Kennzahlen, Revision
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-20-10;Controlling
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-20-15;Inventur
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-20-20;Kennzahlen
+C 02;Büro, Wirtschaft und Verwaltung;C 0215;Finanz- und Rechnungswesen, Controlling;C 0215-20-25;Revision
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-10-10;Banken, Finanzdienstleistungen - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-10-15;Anlage-, Vermögensberatung
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-10-20;Finanzierungsformen, Leasing, Factoring
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-10-25;Wertpapierhandel
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-20-15;Immobilienwirtschaft - Maklergeschäft
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-20-20;Immobilienwirtschaft - Bewertung, Verkehrswertermittlung
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-20-25;Immobilienwirtschaft - Haus- und Grundstücksverwaltung
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-10;Banken, Finanzdienstleistungen
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-15;Versicherungen
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-20;Immobilienwirtschaft, Facility Management
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-20-10;Immobilienwirtschaft - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0220;Finanzdienstleistungen, Versicherungen, Immobilien;C 0220-20-30;Facility Management
+C 02;Büro, Wirtschaft und Verwaltung;C 0225;Handel, Waren-, Produkt-, Verkaufskunde;C 0225-10-10;Außenhandel, Internationale Wirtschaftsbeziehungen - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0225;Handel, Waren-, Produkt-, Verkaufskunde;C 0225-10-15;Außenhandel, Internationale Wirtschaftsbeziehungen - spezielle Länder
+C 02;Büro, Wirtschaft und Verwaltung;C 0225;Handel, Waren-, Produkt-, Verkaufskunde;C 0225-10-20;Export-/Import-/Zollabwicklung
+C 02;Büro, Wirtschaft und Verwaltung;C 0225;Handel, Waren-, Produkt-, Verkaufskunde;C 0225-10;Außenhandel, Internationale Wirtschaftsbeziehungen
+C 02;Büro, Wirtschaft und Verwaltung;C 0225;Handel, Waren-, Produkt-, Verkaufskunde;C 0225-15;Groß- und Einzelhandel
+C 02;Büro, Wirtschaft und Verwaltung;C 0225;Handel, Waren-, Produkt-, Verkaufskunde;C 0225-20;Waren-, Produkt-, Verkaufs-, Sachkunde
+C 02;Büro, Wirtschaft und Verwaltung;C 0230;Kaufmännisches Wissen, Betriebs- und Volkswirtschaftslehre;C 0230-10;Kaufmännische Grundlagen/Qualifizierung
+C 02;Büro, Wirtschaft und Verwaltung;C 0230;Kaufmännisches Wissen, Betriebs- und Volkswirtschaftslehre;C 0230-20;Betriebswirtschaftslehre
+C 02;Büro, Wirtschaft und Verwaltung;C 0230;Kaufmännisches Wissen, Betriebs- und Volkswirtschaftslehre;C 0230-20-10;Betriebswirtschaftslehre - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0230;Kaufmännisches Wissen, Betriebs- und Volkswirtschaftslehre;C 0230-20-15;Betriebswirtschaftslehre - Zertifikatslehrgänge (z.B. EBCL, XPERT Business)
+C 02;Büro, Wirtschaft und Verwaltung;C 0230;Kaufmännisches Wissen, Betriebs- und Volkswirtschaftslehre;C 0230-25;Volkswirtschaftslehre
+C 02;Büro, Wirtschaft und Verwaltung;C 0230;Kaufmännisches Wissen, Betriebs- und Volkswirtschaftslehre;C 0230-15;Auftragsbearbeitung, -abwicklung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-10-20;Unternehmensführung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-25-20;Ergonomie, Arbeitsgestaltung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-25-25;Arbeitsstudium, REFA
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-30;Wirtschafts-, Unternehmensberatung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-35;Wirtschaftsförderung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-10;Management, Unternehmensführung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-10-10;Management - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-10-15;Management - spezielle Anwendungsbereiche
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-10-25;Internationales Management
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-15;Projektmanagement
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-20;Unternehmensplanung, Prozessmanagement
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-20-10;Strategische Unternehmensplanung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-20-15;Prozessmanagement
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-25;Betriebliche Organisation, Arbeitsstudium
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-25-10;Betriebliche Organisation
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-25-15;Planung und Steuerung
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-15-10;Projektmanagement - allgemein
+C 02;Büro, Wirtschaft und Verwaltung;C 0235;Management, Organisation;C 0235-15-15;Projektmanagement - Zertifikatslehrgänge (GPM/IPMA)
+C 00;Bau, Architektur, Rohstoffe;C 0010;Bauleitung;C 0010-10;Bauprojektmanagement
+C 00;Bau, Architektur, Rohstoffe;C 0010;Bauleitung;C 0010-15;Baustellenleitung, -überwachung
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-10;Bautechnik - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-15;Baustatik, -physik
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-20;Energieeffizientes und ökologisches Bauen, Baubiologie
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-30;Bauschäden, -sanierung
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-35;Bausachverständigenwesen, -gutachten
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-40;Vermessungstechnik
+C 00;Bau, Architektur, Rohstoffe;C 0015;Bautechnik, Vermessung;C 0015-25;Behinderten- und altersgerechtes Bauen
+C 00;Bau, Architektur, Rohstoffe;C 0020;Baumaschinenführung;C 0020-10;Baumaschinen - Sachkunde, Technik
+C 00;Bau, Architektur, Rohstoffe;C 0020;Baumaschinenführung;C 0020-15;Baugeräte-, Baumaschinenführung - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0020;Baumaschinenführung;C 0020-20;Baggerführung
+C 00;Bau, Architektur, Rohstoffe;C 0020;Baumaschinenführung;C 0020-25;Kranführung
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-35;Kabelleitungsbau
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-10;Tiefbau - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-15;Straßenbau
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-20;Pflasterbau
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-25;Kanalbau, -betrieb
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-30;Rohrleitungsbau
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-40;Grund-, Wasser-, Felsbau
+C 00;Bau, Architektur, Rohstoffe;C 0025;Straßen- und Tiefbau;C 0025-45;Gleisbau
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-25-10;Beton- und Stahlbetonbau - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-25-15;Schalungsbau, Bewehrung
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-25-20;Schützen, Instandsetzen, Verbinden und Verstärken von Betonbauteilen
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-10;Hochbau - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-15;Mauerwerksbau
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-20;Fassadenbau
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-25;Beton- und Stahlbetonbau
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-30;Feuerungs- und Schornsteinbau
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-35;Gerüstbau
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-40;Dachdeckerei
+C 00;Bau, Architektur, Rohstoffe;C 0030;Hochbau;C 0030-45;Bauwerksabdichtung
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-20;Baulicher Brandschutz
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-45-10;Maler-, Lackiererei, Beschichtung - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-45-15;Korrosionsschutz
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-10;Trockenbau
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-15;Isolierung, Dämmung
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-25;Boden-/Estrichlegerei
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-40;Putz-, Stuckarbeiten
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-35;Fliesen-, Platten-, Mosaiklegerei
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-45;Maler-, Lackiererei, Beschichtung
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-50;Zimmerei
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-55;Fenster-, Türen-, Treppenbau
+C 00;Bau, Architektur, Rohstoffe;C 0035;Ausbau;C 0035-60;Glaserei
+C 00;Bau, Architektur, Rohstoffe;C 0040;Architektur, Bauplanung;C 0040-10;Architektur - allgemein
+C 00;Bau, Architektur, Rohstoffe;C 0040;Architektur, Bauplanung;C 0040-15;Städte-, Orts- und Regionalplanung
+C 00;Bau, Architektur, Rohstoffe;C 0040;Architektur, Bauplanung;C 0040-20;Landschaftsarchitektur, -planung
+C 00;Bau, Architektur, Rohstoffe;C 0045;Rohstoffgewinnung, -verarbeitung;C 0045-20-10;Glas-, Keramikverarbeitung
+C 00;Bau, Architektur, Rohstoffe;C 0045;Rohstoffgewinnung, -verarbeitung;C 0045-20-15;Natur-, Kunststeinverarbeitung
+C 00;Bau, Architektur, Rohstoffe;C 0045;Rohstoffgewinnung, -verarbeitung;C 0045-20-20;Edelmetallverarbeitung
+C 00;Bau, Architektur, Rohstoffe;C 0045;Rohstoffgewinnung, -verarbeitung;C 0045-20;Rohstoffverarbeitung
+C 00;Bau, Architektur, Rohstoffe;C 0045;Rohstoffgewinnung, -verarbeitung;C 0045-10;Rohstoffgewinnung
+C 00;Bau, Architektur, Rohstoffe;C 0045;Rohstoffgewinnung, -verarbeitung;C 0045-15;Sprengtechnik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-25;Licht- und Beleuchtungstechnik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-10;Elektrotechnik, Elektronik - allgemein
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-15;Elektrische Mess-, Steuerungs- und Regelungstechnik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-20;Elektrische Energie- und Anlagentechnik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-30;Normen, Sicherheits- und Prüfbestimmungen in elektrischen Anlagen
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-35;Elektrotechnisch unterwiesene Personen - Schulungen
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-40;Elektrofachkräfte für festgelegte Tätigkeiten - Lehrgänge
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0410;Elektrotechnik, Elektronik;C 0410-45;Elektrofachkräfte für festgelegte Tätigkeiten - Jahresunterweisung
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0415;Mechatronik, Mikrotechnik;C 0415-10;Mechatronik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0415;Mechatronik, Mikrotechnik;C 0415-15;Mikro-, Nanotechnik, Halbleitertechnologie
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0420;Informations- und Kommunikationstechnik;;
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-10;Energieversorgung und -management
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-15;Anlagen- und Kraftwerkstechnik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-20;Erneuerbare Energien
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-25;Energieberatung
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-20-10;Erneuerbare Energien - allgemein
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-20-15;Erdwärme
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-20-20;Photovoltaik
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-20-25;Solarthermie
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0425;Energieversorgung;C 0425-20-30;Windenergie
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0430;Wasserver- und -entsorgung;C 0430-10;Wasserversorgung
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0430;Wasserver- und -entsorgung;C 0430-15;Abwasser, Gewässerschutz, Wasserwirtschaft
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0430;Wasserver- und -entsorgung;C 0430-20;Betriebsbeauftragte für Gewässerschutz - Schulungen
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0435;Abfall- und Kreislaufwirtschaft;C 0435-15;Sondermüll, Altlasten, Bodenschutz
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0435;Abfall- und Kreislaufwirtschaft;C 0435-10;Abfallwirtschaft, Entsorgung
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0435;Abfall- und Kreislaufwirtschaft;C 0435-20;Recycling
+C 04;Elektro, Energie, Ver- und Entsorgung;C 0435;Abfall- und Kreislaufwirtschaft;C 0435-25;Betriebsbeauftragte für Abfallwirtschaft - Schulungen
+C 06;Forschung und Entwicklung, Konstruktion;C 0610;Forschung und Entwicklung;;
+C 06;Forschung und Entwicklung, Konstruktion;C 0615;Normung;;
+C 06;Forschung und Entwicklung, Konstruktion;C 0620;Technisches Zeichnen, Bauzeichnen;;
+C 06;Forschung und Entwicklung, Konstruktion;C 0625;Konstruktion;;
+C 06;Forschung und Entwicklung, Konstruktion;C 0630;Computer Aided Design (CAD);;
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-30-10;Restaurant-, Bankettservice
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-30-15;Barservice
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-30-20;Weinseminare
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-30-25;Catering und Partyservice
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-10;Hotel- und Gaststättengewerbe - Grundlagen
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-15;Hotel- und Gaststättengewerbe - Management, Verwaltung
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-20;Hotelempfang, -rezeption
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-25;Housekeeping, Zimmerdienst
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-30;Restaurant-, Bankett-, Barservice
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0810;Hotel- und Gaststättengewerbe;C 0810-35;Systemgastronomie
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0815;Tourismus, Freizeitwirtschaft, Animation;C 0815-10;Tourismus, Freizeitwirtschaft, Animation - allgemein
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0815;Tourismus, Freizeitwirtschaft, Animation;C 0815-15;Reiseleitung, Fremdenführung
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0820;Messe- und Veranstaltungsmanagement;;
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0825;Hauswirtschaft;;
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0830;Küchenwesen;C 0830-25;Patisserie, Süßspeisen
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0830;Küchenwesen;C 0830-10;Kochen, Küche
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0830;Küchenwesen;C 0830-15;Diätküche
+C 08;Gastgewerbe, Tourismus, Hauswirtschaft, Küchenwesen;C 0830;Küchenwesen;C 0830-20;Gemeinschaftsverpflegung
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-10;Ärztliche Fachfortbildung - Humanmedizin (allgemein)
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-15;Chirurgie
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-20;Gynäkologie
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-25;Innere Medizin
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-30;Notfallmedizin
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-35;Onkologie
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-40;Orthopädie, Rheumatologie
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-45;Psychiatrie
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-50;Urologie
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10-55;Weitere humanmedizinische Fachgebiete
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-25;Strahlenschutz in der Medizin/Röntgenschein
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-30;Rettungsdienst
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-35;Betriebssanitätswesen, Erste Hilfe
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-10;Ärztliche Fachfortbildung - Humanmedizin
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-15;Ärztliche Fachfortbildung - Zahnmedizin
+C 10;Gesundheit, Sport, Körperpflege;C 1010;Human-, Zahnmedizin, Rettungsdienst;C 1010-20;Medizinisches Wissen für Nichtfachleute
+C 10;Gesundheit, Sport, Körperpflege;C 1015;Tiermedizin;C 1015-10;Tierärztliche Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1015;Tiermedizin;C 1015-15;Naturheilkunde und alternative Therapien in der Tiermedizin, Tierphysiotherapie
+C 10;Gesundheit, Sport, Körperpflege;C 1015;Tiermedizin;C 1015-20;Tierpsychologie
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-21;Leistungsangebote im medizinischen Bereich (z.B. IGeL-Leistungen)
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-10;Gesundheitsmanagement, Case Management
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-15;Medizinische Assistenz - allgemein
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-20;Praxismanagement
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-25;Abrechnung, Buchführung - Gesundheitswesen
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-35;Medizinisch-technische Assistenz, medizinisches Labor
+C 10;Gesundheit, Sport, Körperpflege;C 1020;Gesundheitsmanagement, medizinische Assistenz und Dokumentation;C 1020-40;Medizinische Dokumentation/Kodierung
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20;Kranken-, Altenpflege - Fachpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10;Fachpflege - übergreifende Themen
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-10;Gesprächsführung, Beratung in der Kranken- und Altenpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-15;Palliativpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-20;Prophylaxe in der Pflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-25;Schmerztherapie in der Pflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-30;Sterbebegleitung und Umgang mit dem Tod
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-35;Wundmanagement, Verbandstechniken in der Pflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-40;Fachpflege - weitere übergreifende Themen
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-15;Fachpflege - Chirurgie, Operationsdienst
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-20;Fachpflege - Geriatrie/Gerontologie und Rehabilitation
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-25;Fachpflege - Innere Medizin, Anästhesie und Intensivmedizin
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-30;Fachpflege - Neurologie, Neurochirurgie
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-35;Fachpflege - Psychiatrie, Kinder-, Jugend- und Gerontopsychiatrie
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-40;Fachpflege - Urologie
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-45;Fachpflege - sonstige Fachgebiete
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-25;Ambulante Pflege, Haus- und Familienpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-10;Kranken-, Altenpflege - Grundqualifizierung
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-15;Kranken-, Altenpflege - Fachfortbildung (übergreifend)
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-30;Kranken-, Altenbetreuung
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-35;Nachschulung für Betreuungskräfte
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-40;Entbindungspflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-45;Leitung/Lehrtätigkeiten in der Pflege
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-50;Pflegedokumentation, -planung
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-16;Kranken-, Altenpflege - spezielle Themengebiete
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-20-10-11;Pflegeberater/in
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-30-10;Kranken-, Altenbetreuung - allgemein
+C 10;Gesundheit, Sport, Körperpflege;C 1025;Pflege;C 1025-30-15;Kranken-, Altenbetreuung - Menschen mit Demenzerkrankung
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-10;Physiotherapie - Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-15;Atemtherapie, Atempflege
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-20;Funktionelle Physiotherapie/Bewegungslehre
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-25;Komplexe Behandlungsmethoden spezieller Krankheitsbilder
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-35;Psychomotorik, Sensomotorik, Motopädie
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-40;Sportphysiotherapie, Bäderwesen, Rehabilitation
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-45;Sonstige Physiotherapietechniken
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-20-10;Massage - Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-20-15;Fußreflexzonenmassage
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-20-20;Manuelle Lymphdrainage
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-20-25;Sport-, Gesundheits- und Fitnessmassage
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-20-30;Sonstige Massagetechniken, -formen und -therapien
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-10;Ergotherapie
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15;Physiotherapie
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-20;Massagetechniken
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-25;Logopädie
+C 10;Gesundheit, Sport, Körperpflege;C 1030;Ergo-, Physiotherapie, Logopädie;C 1030-15-30;Manuelle Therapie/Behandlungsmethoden, Muskeldehntechnik
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-10;Psychologie - Grundlagen-/Fachwissen
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-15;Psychologie - spezielle Anwendungsbereiche
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-20;Psychotherapie - allgemein
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-25;Psychotherapie - spezielle Therapieformen, -verfahren
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-25-10;Kinder- und Jugendlichen-Psychotherapie
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-25-15;Systemische Therapie
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-25-20;Tiefenpsychologische Therapieformen
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-25-25;Verhaltensorientierte Therapien
+C 10;Gesundheit, Sport, Körperpflege;C 1035;Psychologie, Psychotherapie;C 1035-25-30;Sonstige spezielle Psychotherapieformen, -verfahren
+C 10;Gesundheit, Sport, Körperpflege;C 1040;Medizin-, Orthopädie-, Zahntechnik, Augenoptik, Hörgeräteakustik;C 1040-10;Medizintechnik
+C 10;Gesundheit, Sport, Körperpflege;C 1040;Medizin-, Orthopädie-, Zahntechnik, Augenoptik, Hörgeräteakustik;C 1040-15;Orthopädietechnik
+C 10;Gesundheit, Sport, Körperpflege;C 1040;Medizin-, Orthopädie-, Zahntechnik, Augenoptik, Hörgeräteakustik;C 1040-20;Zahntechnik
+C 10;Gesundheit, Sport, Körperpflege;C 1040;Medizin-, Orthopädie-, Zahntechnik, Augenoptik, Hörgeräteakustik;C 1040-25;Augenoptik
+C 10;Gesundheit, Sport, Körperpflege;C 1040;Medizin-, Orthopädie-, Zahntechnik, Augenoptik, Hörgeräteakustik;C 1040-30;Hörgeräteakustik
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-10-10;Diätwesen, Ernährung - Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-10-15;Ernährungsberatung
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-10-20;Vollwert- und vegetarische Ernährung
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-15-10;Gesundheitsförderung, -training - Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-15-15;Gesundheitsberatung
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-15-20;Entspannungstherapien und -methoden
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-25-10;Ayurvedische Medizin
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-25-15;Homöopathie
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-25-20;Traditionelle Chinesische Medizin (TCM)
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-25-25;Sonstige Alternative Therapien
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-10;Diätwesen, Ernährung
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-15;Gesundheitsförderung, -training
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-20;Naturheilkunde
+C 10;Gesundheit, Sport, Körperpflege;C 1045;Ernährung, Gesundheitsförderung, Naturheilkunde, alternative Therapien;C 1045-25;Alternative Therapien
+C 10;Gesundheit, Sport, Körperpflege;C 1050;Sport;C 1050-10;Sport - Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1050;Sport;C 1050-15;Sportmanagement
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-15;Farb-, Stil-, und Typberatung
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-20-10;Kosmetik - Fachfortbildung
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-20-15;Kosmetische Massage und Lymphdrainage
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-20-20;Kosmetische Spezialbehandlungen
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-30-10;Fußpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-30-15;Hand- und Nagelpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-30-20;Nageldesign und Nagelmodellage
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-10;Friseurhandwerk
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-20;Kosmetik
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-30;Fuß-, Hand- und Nagelpflege
+C 10;Gesundheit, Sport, Körperpflege;C 1055;Friseurhandwerk, Kosmetik, Körperpflege;C 1055-25;Visagistik, Maskenbildnerei
+C 34;Sprachen;C 3430;Französisch;C 3430-10;Französisch - Grundlagen
+C 34;Sprachen;C 3430;Französisch;C 3430-15;Französisch - Aufbau-/Kompaktkurse
+C 34;Sprachen;C 3430;Französisch;C 3430-20;Französisch - Fachsprachen
+C 34;Sprachen;C 3435;Spanisch;C 3435-10;Spanisch - Grundlagen
+C 34;Sprachen;C 3435;Spanisch;C 3435-15;Spanisch - Aufbau-/Kompaktkurse
+C 34;Sprachen;C 3435;Spanisch;C 3435-20;Spanisch - Fachsprachen
+C 34;Sprachen;C 3440;Italienisch;C 3440-10;Italienisch - Grundlagen
+C 34;Sprachen;C 3440;Italienisch;C 3440-15;Italienisch - Aufbau-/Kompaktkurse
+C 34;Sprachen;C 3440;Italienisch;C 3440-20;Italienisch - Fachsprachen
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-10;Portugiesisch, Rumänisch
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-15;Russisch und andere slawische Sprachen
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-20;Niederländisch
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-25;Skandinavische Sprachen
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-30;Chinesisch
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-35;Japanisch
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-40;Arabisch
+C 34;Sprachen;C 3445;Weitere Fremdsprachen;C 3445-45;Andere Fremdsprachen/Sprachkombinationen
+C 34;Sprachen;C 3450;Gebärdensprache, Blindenschrift;;
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-10;Wirtschaftsenglisch
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-10-10;Wirtschaftsenglisch - allgemein
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-10-15;Wirtschaftsenglisch - Cambridge-Zertifikate
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-10-20;Wirtschaftsenglisch - LCCI
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-10-25;Wirtschaftsenglisch - TOEIC
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-10-30;Wirtschaftsenglisch - weitere Zertifikate
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-15;Wirtschaftsfranzösisch
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-20;Wirtschaftsspanisch
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-25;Wirtschaftsitalienisch
+C 34;Sprachen;C 3415;Wirtschaftssprachen;C 3415-30;Weitere Wirtschaftssprachen
+C 34;Sprachen;C 3410;Übersetzen, Dolmetschen;;
+C 34;Sprachen;C 3420;Deutsch;C 3420-10;Deutsch - allgemein
+C 34;Sprachen;C 3420;Deutsch;C 3420-15;Deutsch - Fachsprachen
+C 34;Sprachen;C 3425;Englisch;C 3425-10;Englisch - Grundlagen
+C 34;Sprachen;C 3425;Englisch;C 3425-15;Englisch - Aufbau-/Kompaktkurse
+C 34;Sprachen;C 3425;Englisch;C 3425-20;Englisch - Zertifikate
+C 34;Sprachen;C 3425;Englisch;C 3425-20-10;Englisch - Cambridge-Zertifikate
+C 34;Sprachen;C 3425;Englisch;C 3425-20-15;Englisch - TOEFL
+C 34;Sprachen;C 3425;Englisch;C 3425-20-20;Englisch - IELTS
+C 34;Sprachen;C 3425;Englisch;C 3425-20-25;Englisch - weitere Zertifikate
+C 34;Sprachen;C 3425;Englisch;C 3425-25;Technisches Englisch
+C 34;Sprachen;C 3425;Englisch;C 3425-30;Englisch - weitere Fachsprachen
